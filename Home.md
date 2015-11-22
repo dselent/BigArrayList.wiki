@@ -52,7 +52,7 @@ All files written to disk are stored in one folder, which can be specified by th
         //get the element at index 5
         System.out.println(bal.get(5));
 			
-        //get the element at index 5
+        //set the element at index 5
         bal.set(5, 100l);
 			
         //get the element at index 5
