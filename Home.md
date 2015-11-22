@@ -72,4 +72,4 @@ Use BigArrayList as if it were a regular ArrayList.  There are more constructor 
 ## Notes + Warnings
 Random operations are slow and should be avoided.
 
-Some types of serialization will clear the contents on disk automatically when your program terminates and some will not.  It is always recommended to use the "clearMemory()" function when you are done using the BigArrayList.  If your program crashes for any reason, you are responsible to clear any contents on disk.
+Some types of serialization will clear the contents on disk automatically when your program terminates and some will not.  It is recommended to use the "clearMemory()" function when you are done using the BigArrayList.  If your program crashes for any reason, you are responsible to clear any contents on disk.
