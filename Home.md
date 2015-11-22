@@ -20,6 +20,8 @@ BigArrayList uses an LRU cache replacement policy to determine which block of da
 
 All files written to disk are stored in one folder, which can be specified by the programmer. Each BigArrayList instance has its own file prefix in order to distinguish one instance from another. This is done automatically by analyzing the files in the designated folder. The first file will always be named in the form of “<memoryInstanceNumber >_memory_0.jobj", where the variable “memoryInstanceNumber” uniquely defines the instance. A loop in the program starts with this variable set to zero and will continue to loop and increment the variable until a file name does not exist. This allows for multiple BigArrayList objects to be used in a single program as well as an array of BigArrayList objects.
 
+![](https://drive.google.com/file/d/0B1LHtLT3FfPJa1k2VkRhVUI2U3M/view?usp=sharing)
+
 ## Types of serialization
 
 1. Regular Object
@@ -29,39 +31,44 @@ All files written to disk are stored in one folder, which can be specified by th
 
 ## Code Example
 
-`import com.dselent.bigarraylist.BigArrayList;`
+`
+    import com.dselent.bigarraylist.BigArrayList;
 
-
-`public class SimpleExample`
-`{`
-  `public static void main(String args[]) throws Exception`
-  `{`
-    `//create a BigArrayList of Longs`
-    `//cache block size = 1 million`
-    `//cache blocks = 4`
-    `BigArrayList<Long> bal = new BigArrayList<Long>(1000000, 4);`
+    public class SimpleExample
+    {
+      public static void main(String args[]) throws Exception
+      {
+        //create a BigArrayList of Longs
+        //cache block size = 1 million
+        //cache blocks = 4
+        BigArrayList<Long> bal = new BigArrayList<Long>(1000000, 4);
 			
-    `//add 10 million elements`
-    `for(long i=0; i<10000000; i++)`
-    `{`
-      `bal.add(i);`
-    `}`
+        //add 10 million elements
+        for(long i=0; i<10000000; i++)
+        {
+          bal.add(i);
+        }
 			
-    `//get the element at index 5`
-    `System.out.println(bal.get(5));`
+        //get the element at index 5
+        System.out.println(bal.get(5));
 			
-    `//get the element at index 5`
-    `bal.set(5, 100l);`
+        //get the element at index 5
+        bal.set(5, 100l);
 			
-    `//get the element at index 5`
-    `System.out.println(bal.get(5));`
+        //get the element at index 5
+        System.out.println(bal.get(5));
 		
-    `//clear contents on disk`
-    `bal.clearMemory();`
-  `}`
-`}`
+        //clear contents on disk
+        bal.clearMemory();
+      }
+    }
+`
 
 
 ## How to Use
 
 Download the javadocs in the doc folder for more information and the BigArrayList.jar file to conveniently use the library.  [https://github.com/dselent/BigArrayList](https://github.com/dselent/BigArrayList)
+
+## Notes + Warnings
+
+Some types of serialization will clear the contents on disk when your program terminates and some will not.  It is always recommended to use the clearMemory() function when you are done using the BigArrayList.  If your program crashes for any reason, you are responsible to clear any contents on disk.
