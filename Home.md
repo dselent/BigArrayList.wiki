@@ -30,9 +30,10 @@ All files written to disk are stored in one folder, which can be specified by th
 
 ## Code Example
 
-`    
+    `
+    
     import com.dselent.bigarraylist.BigArrayList;
-
+    
     public class SimpleExample
     {
       public static void main(String args[]) throws Exception
@@ -61,7 +62,7 @@ All files written to disk are stored in one folder, which can be specified by th
         bal.clearMemory();
       }
     }
-`
+    `
 
 
 ## How to Use
