@@ -6,11 +6,11 @@ A BigArrayList is basically an ArrayList that can handle a much larger amount of
 2. Getting and Setting elements
 3. Removing elements from the list
 
-# BigArrayList Size
+## BigArrayList Size
 
 The number of elements a BigArrayList can hold is 2^63-1 elements.  This number is currently considered a theoretical limit, since it would take too much time and space to store that many elements. A more practical limit would be based on the combination of available RAM and disk space because the amount of space will likely be the limiting factor.
 
-# Internal Working
+## Internal Working
 
 BigArrayList is internally made up of an ArrayList of ArrayList objects, which represents the number of cache blocks and the elements in each cache block. The size of the outer ArrayList is equal to the number of cache blocks, where each element represents a cache block. The size of the inner ArrayList is equal to the size of a cache block, where each element is an element of data in the cache block. This is the largest amount of data that can be held in memory at a given time. All other data is stored on disk and swapped into memory when needed. Default values are provided for the number of cache blocks and their size; however the programmer has the option to set these values.
 
@@ -20,14 +20,14 @@ BigArrayList uses an LRU cache replacement policy to determine which block of da
 
 All files written to disk are stored in one folder, which can be specified by the programmer. Each BigArrayList instance has its own file prefix in order to distinguish one instance from another. This is done automatically by analyzing the files in the designated folder. The first file will always be named in the form of “<memoryInstanceNumber >_memory_0.jobj", where the variable “memoryInstanceNumber” uniquely defines the instance. A loop in the program starts with this variable set to zero and will continue to loop and increment the variable until a file name does not exist. This allows for multiple BigArrayList objects to be used in a single program as well as an array of BigArrayList objects.
 
-# Types of serialization
+## Types of serialization
 
 1. Regular Object
 2. Memory-mapped
 3. [FST](https://github.com/RuedigerMoeller/fast-serialization/wiki/Serialization) 
 4. Memory-mapped + FST
 
-# Code Example
+## Code Example
 
 `
 import com.dselent.bigarraylist.BigArrayList;
@@ -62,6 +62,6 @@ public class SimpleExample
 }
 `
 
-# How to Use
+##How to Use
 
 Download the javadocs in the doc folder for more information and the BigArrayList.jar file to conveniently use the library.
