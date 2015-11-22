@@ -67,9 +67,9 @@ All files written to disk are stored in one folder, which can be specified by th
 
 ## How to Use
 
-Use BigArrayList as if it were a regular ArrayList.  There are more constructor options to specify the amount of data in memory and fewer functions.  Make sure to call clearMemory() when done using the object.  Download the javadocs in the doc folder for more information and the BigArrayList.jar file to conveniently add the library to existing projects.  [https://github.com/dselent/BigArrayList](https://github.com/dselent/BigArrayList)
+Use BigArrayList as if it were a regular ArrayList.  There are more constructor options to specify the amount of data in memory and fewer functions.  Make sure to call "clearMemory()" when done using the object.  Download the javadocs in the doc folder for more information and the BigArrayList.jar file to conveniently add the library to existing projects.  [https://github.com/dselent/BigArrayList](https://github.com/dselent/BigArrayList)
 
 ## Notes + Warnings
 Random operations are slow and should be avoided.
 
-Some types of serialization will clear the contents on disk automatically when your program terminates and some will not.  It is always recommended to use the clearMemory() function when you are done using the BigArrayList.  If your program crashes for any reason, you are responsible to clear any contents on disk.
+Some types of serialization will clear the contents on disk automatically when your program terminates and some will not.  It is always recommended to use the "clearMemory()" function when you are done using the BigArrayList.  If your program crashes for any reason, you are responsible to clear any contents on disk.
