@@ -29,39 +29,39 @@ All files written to disk are stored in one folder, which can be specified by th
 
 ## Code Example
 
-`
-import com.dselent.bigarraylist.BigArrayList;
+`import com.dselent.bigarraylist.BigArrayList;`
 
-public class SimpleExample
-{
-  public static void main(String args[]) throws Exception
-  {
-    //create a BigArrayList of Longs
-    //cache block size = 1 million
-    //cache blocks = 4
-    BigArrayList<Long> bal = new BigArrayList<Long>(1000000, 4);
+
+`public class SimpleExample`
+`{`
+  `public static void main(String args[]) throws Exception`
+  `{`
+    `//create a BigArrayList of Longs`
+    `//cache block size = 1 million`
+    `//cache blocks = 4`
+    `BigArrayList<Long> bal = new BigArrayList<Long>(1000000, 4);`
 			
-    //add 10 million elements
-    for(long i=0; i<10000000; i++)
-    {
-      bal.add(i);
-    }
+    `//add 10 million elements`
+    `for(long i=0; i<10000000; i++)`
+    `{`
+      `bal.add(i);`
+    `}`
 			
-    //get the element at index 5
-    System.out.println(bal.get(5));
+    `//get the element at index 5`
+    `System.out.println(bal.get(5));`
 			
-    //get the element at index 5
-    bal.set(5, 100l);
+    `//get the element at index 5`
+    `bal.set(5, 100l);`
 			
-    //get the element at index 5
-    System.out.println(bal.get(5));
+    `//get the element at index 5`
+    `System.out.println(bal.get(5));`
 		
-    //clear contents on disk
-    bal.clearMemory();
-  }
-}
-`
+    `//clear contents on disk`
+    `bal.clearMemory();`
+  `}`
+`}`
 
-##How to Use
 
-Download the javadocs in the doc folder for more information and the BigArrayList.jar file to conveniently use the library.
+## How to Use
+
+Download the javadocs in the doc folder for more information and the BigArrayList.jar file to conveniently use the library.  [https://github.com/dselent/BigArrayList](https://github.com/dselent/BigArrayList)
