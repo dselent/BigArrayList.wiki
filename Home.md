@@ -20,7 +20,6 @@ BigArrayList uses an LRU cache replacement policy to determine which block of da
 
 All files written to disk are stored in one folder, which can be specified by the programmer. Each BigArrayList instance has its own file prefix in order to distinguish one instance from another. This is done automatically by analyzing the files in the designated folder. The first file will always be named in the form of “<memoryInstanceNumber >_memory_0.jobj", where the variable “memoryInstanceNumber” uniquely defines the instance. A loop in the program starts with this variable set to zero and will continue to loop and increment the variable until a file name does not exist. This allows for multiple BigArrayList objects to be used in a single program as well as an array of BigArrayList objects.
 
-![](https://drive.google.com/file/d/0B1LHtLT3FfPJa1k2VkRhVUI2U3M/view?usp=sharing)
 
 ## Types of serialization
 
@@ -31,7 +30,7 @@ All files written to disk are stored in one folder, which can be specified by th
 
 ## Code Example
 
-`
+`    
     import com.dselent.bigarraylist.BigArrayList;
 
     public class SimpleExample
