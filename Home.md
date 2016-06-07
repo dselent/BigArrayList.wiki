@@ -73,3 +73,5 @@ Use BigArrayList as if it were a regular ArrayList.  There are more constructor 
 Random operations are slow and should be avoided.
 
 Some types of serialization will clear the contents on disk automatically when your program terminates and some will not.  It is recommended to use the "clearMemory()" function when you are done using the BigArrayList.  If your program crashes for any reason, you are responsible to clear any contents on disk.
+
+You should treat storing any element retrieved from a BigArrayList as if it were a copy-by-value.  The reason for this is because the content in a BigArrayList can be serialized and deserialized during any operation.  Therefore, upon deserialization, a new object is created.  Any old references in the program are now referencing a different object than what is being stored in the BigArrayList.  If you retrieve an element from a BigArrayList and change it, make sure to save it back to the list.
